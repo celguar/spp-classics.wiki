@@ -10,7 +10,7 @@
 1. Open the updated repack folder and run Server_Update.bat
 2. Choose expansion, **don't start** the server.
 3. Choose "Save Manager".
-4. Your current bots & characters will be **overwritten**, you need to make a save now, if you want to keep them.
+4. Your current bots & characters will be **overwritten**, you need to make a save now in case you want to keep them.
 5. Choose "Open Saves folder".
 6. locate "old" folder and paste your previously copied files **inside**.
 7. Reopen Save Manager menu by going back and selecting it again
