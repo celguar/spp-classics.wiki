@@ -16,4 +16,4 @@
 7. Reopen Save Manager menu by going back and selecting it again
 8. If everything is right you should see a 11th Old Save slot
 9. Choose Load and select 11 slot.
-10. Go back and start the server
+10. After its finished you can go back and start the server
