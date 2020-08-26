@@ -16,5 +16,5 @@
 7. Reopen Save Manager menu by going back and selecting it again
 8. If everything is right you should see a 11th Old Save slot
 9. Choose Load and select 11 slot.
-10. **Important!** Don't forget to check settings in aiplayerbot.conf. You can change bot number / account number to be the same as in old repack, or increase it to have more bots created.
+10. **Important!** Don't forget to check settings in SPP_Server/Settings/%expansion%/aiplayerbot.conf. You can change bot number / account number to be the same as in old repack, or increase it to have more bots created.
 11. After its finished you can go back and start the server
