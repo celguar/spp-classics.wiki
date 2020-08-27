@@ -29,7 +29,7 @@
 * do not mount if master is far away
 * 'queue' prefix to queue chat commands in 1 sec per bot
 * Improve movement precision
-* Bots in player's guild won't be randomised if they have rank member+ (they will replenish their food/potions instead)
+* Bots in player's guild won't be randomised (keep their lvl/gear/inventory) if they have rank member+ (they will replenish their food/potions instead)
 * Fixed bots changing talent tree on randomise (they still will redistribute talents, but should use the same talent tree as a base)
 * Bots will save money on randomise and get a little exctra each time they are revived/randomised
 
