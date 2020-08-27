@@ -1,0 +1,34 @@
+# Update 28.08
+##      Many thanks to Ike3 for keeping updating and improving Playerbots! 👍 
+
+
+### This update includes the following:
+* 'ads' strategy to drop targets that can bring ads
+* 'ranged' and 'close' strategies
+* move crowd control abilities to separate strategy 'cc'
+* flee with pet in ads strategy
+* hunter, warlock: 'pet' strategies
+* ra command to remove positive aura (e.g. ra dampen magic)
+* Fix sell action do not use item categories (i.e. s food)
+* AiPlayerbot.RandomBotQuestIds config parameter (quests that random bots mark as completed and rewarded)
+* hibernate, banish and scare beast cc
+* mage bots now distribute conjured food/water to nearby bots
+* do not taunt from other tanks
+* distribute healers among party members move evenly
+* 'behind' strategy to make melee bots attack from behind
+* group chat filter (e.g. @Group1, @Group2-3, @group7-)
+* Skip healers with no mana when distributing heals on party
+* Initial support for stances (aka combat formations)
+* Fix warrior do not do sunder armor more than 5 times
+* rewrite paladin blessings (paladins buff according to target class)
+* 'dps aoe' strategy to evenly distribute dps
+* calculate threat as percent from tank threat
+* @Ranged and @melee chat filters
+* near, tank, turnback, behind stances
+* flee to tank only if enemy is close
+* do not mount if master is far away
+* 'queue' prefix to queue chat commands in 1 sec per bot
+* Improve movement precision
+* Bots in player's guild won't be randomised if they have rank member+ (they will replenish their food/potions instead)
+* Fixed bots changing talent tree on randomise (they still will redistribute talents, but should use the same talent tree as a base)
+* Bots will save money on randomise and get a little exctra each time they are revived/randomised
