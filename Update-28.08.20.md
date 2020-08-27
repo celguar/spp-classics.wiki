@@ -1,5 +1,5 @@
-# Update 28.08
-##      Many thanks to Ike3 for keeping updating and improving Playerbots! 👍 
+##      Many thanks to Ike3 for updating and improving Playerbots! 👍 
+### Thanks also go to all who helped by testing & bug reporting, and by just sharing their thoughts on this project!
 
 
 ### This update includes the following:
@@ -32,3 +32,5 @@
 * Bots in player's guild won't be randomised if they have rank member+ (they will replenish their food/potions instead)
 * Fixed bots changing talent tree on randomise (they still will redistribute talents, but should use the same talent tree as a base)
 * Bots will save money on randomise and get a little exctra each time they are revived/randomised
+
+## Feel free to report any bugs/suggestions [here](https://github.com/celguar/mangosbot-bots/issues)
