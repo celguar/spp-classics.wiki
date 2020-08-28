@@ -31,7 +31,7 @@
 * Improve movement precision
 * Low level healer bots will cast offensive spells if not in group
 * All Paladins use Devotion Aura at low level
-* All Paladins use BoM until 14 level (Healers will use BoW after 14)
+* All Paladins use BoM until level 14 (Healers will use BoW after 14, Tanks will use BoK if available)
 * Bots in player's guild won't be randomised (keep their lvl/gear/inventory) if they have rank member+ (they will replenish their food/potions instead)
 * Fixed bots changing talent tree on randomise (they still will redistribute talents, but should use the same talent tree as a base)
 * Bots will save money on randomise and get a little extra each time they are revived/randomised
