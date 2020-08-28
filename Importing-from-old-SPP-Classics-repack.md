@@ -18,4 +18,3 @@
 9. Choose Load and select 11 slot.
 10. **Important!** Don't forget to check settings in SPP_Server/Settings/%expansion%/aiplayerbot.conf. You can change bot number / account number to be the same as in old repack, or increase it to have more bots created.
 11. After its finished you will have all your accounts/characters/randombots transfered.
-12. Go back to the menu and start the server.
