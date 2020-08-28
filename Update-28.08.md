@@ -31,7 +31,7 @@
 * 'queue' prefix to queue chat commands in 1 sec per bot
 * Improve movement precision
 * Improve bots actions speed
-* Low level healer bots will cast offensive spells if not in group
+* Healer bots will cast offensive spells if not in group
 * All Paladins use Devotion Aura at low level
 * All Paladins use BoM until level 14 (Healers will use BoW after 14, Tanks will use BoK if available)
 * Random Bots in player's guild won't be randomised (keep their lvl/gear/inventory) **if they have rank "Member" or higher** (they will replenish their food/potions instead)
