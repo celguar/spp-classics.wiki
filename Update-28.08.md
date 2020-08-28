@@ -11,6 +11,7 @@
 * ra command to remove positive aura (e.g. ra dampen magic)
 * Fix sell action do not use item categories (i.e. s food)
 * AiPlayerbot.RandomBotQuestIds config parameter (quests that random bots mark as completed and rewarded)
+* Attunement for MC & BWL added to the above mentioned parameter
 * hibernate, banish and scare beast cc
 * mage bots now distribute conjured food/water to nearby bots
 * do not taunt from other tanks
