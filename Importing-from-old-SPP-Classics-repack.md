@@ -12,7 +12,7 @@
 3. Choose "Save Manager".
 4. Your current bots & characters will be **overwritten**, make a save now in case you want to keep them.
 5. Choose "Open Saves folder".
-6. locate "**old**" folder and paste your previously copied files **inside**. Old save won't work if copied in Save 1-10 folders.
+6. locate "**old**" folder and paste your previously copied files **inside**. Old saves won't work if copied in Save 1-10 folders.
 7. Reopen Save Manager menu by going back and selecting it again
 8. If everything is right you should see a 11th Old Save slot
 9. Choose Load and select 11 slot.
